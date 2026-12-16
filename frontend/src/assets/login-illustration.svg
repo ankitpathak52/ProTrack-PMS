@@ -1,0 +1,130 @@
+<svg width="560" height="500" viewBox="0 0 560 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.38" />
+      <stop offset="60%" stop-color="#4F46E5" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#120B34" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cardSurface" x1="100" y1="90" x2="460" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06" />
+    </linearGradient>
+    <linearGradient id="cardStroke" x1="100" y1="90" x2="460" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.12" />
+    </linearGradient>
+    <linearGradient id="violetGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#A78BFA" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="pinkGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F472B6" />
+      <stop offset="100%" stop-color="#9333EA" />
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </linearGradient>
+    <filter id="softShadow" x="50" y="60" width="460" height="390" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#07031A" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <!-- Ambient Glow -->
+  <circle cx="280" cy="245" r="235" fill="url(#bgGlow)" />
+
+  <!-- Subtle Orbit Rings -->
+  <circle cx="280" cy="245" r="205" stroke="#A78BFA" stroke-opacity="0.12" stroke-dasharray="6 8" stroke-width="1.5" />
+  <circle cx="280" cy="245" r="155" stroke="#C4B5FD" stroke-opacity="0.10" stroke-width="1" />
+
+  <!-- Decorative Floating Spheres -->
+  <circle cx="92" cy="115" r="12" fill="url(#violetGrad)" fill-opacity="0.7" />
+  <circle cx="468" cy="135" r="8" fill="#38BDF8" fill-opacity="0.75" />
+  <circle cx="448" cy="390" r="14" fill="url(#pinkGrad)" fill-opacity="0.6" />
+  <circle cx="110" cy="375" r="7" fill="#34D399" fill-opacity="0.7" />
+
+  <!-- Main Dashboard Glass Panel -->
+  <g filter="url(#softShadow)">
+    <rect x="96" y="102" width="368" height="276" rx="24" fill="#1A1142" fill-opacity="0.88" />
+    <rect x="96" y="102" width="368" height="276" rx="24" fill="url(#cardSurface)" stroke="url(#cardStroke)" stroke-width="1.5" />
+
+    <!-- Top Window Bar -->
+    <rect x="96" y="102" width="368" height="40" rx="24" fill="#FFFFFF" fill-opacity="0.05" />
+    <circle cx="122" cy="122" r="5" fill="#FB7185" />
+    <circle cx="139" cy="122" r="5" fill="#FBBF24" />
+    <circle cx="156" cy="122" r="5" fill="#34D399" />
+    <rect x="210" y="116" width="140" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.12" />
+    <rect x="394" y="114" width="50" height="16" rx="8" fill="url(#violetGrad)" fill-opacity="0.85" />
+
+    <!-- Left Mini Card inside Dashboard: Progress Donut -->
+    <rect x="116" y="160" width="148" height="196" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12" />
+    <circle cx="190" cy="224" r="36" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="10" />
+    <circle cx="190" cy="224" r="36" stroke="url(#violetGrad)" stroke-width="10" stroke-linecap="round" stroke-dasharray="176 226" transform="rotate(-90 190 224)" />
+    <circle cx="190" cy="224" r="24" fill="#170E3C" />
+    <path d="M181 224.5L187 230.5L200 217.5" stroke="#A78BFA" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Checklist Lines -->
+    <rect x="134" y="282" width="14" height="14" rx="4" fill="url(#emeraldGrad)" />
+    <path d="M137.5 289L140 291.5L144.5 286.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="156" y="285" width="88" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.28" />
+
+    <rect x="134" y="308" width="14" height="14" rx="4" fill="url(#violetGrad)" />
+    <path d="M137.5 315L140 317.5L144.5 312.5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="156" y="311" width="72" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.20" />
+
+    <rect x="134" y="334" width="14" height="14" rx="4" fill="#FFFFFF" fill-opacity="0.15" />
+    <rect x="156" y="337" width="60" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.14" />
+
+    <!-- Right Upper Card inside Dashboard: Analytics Bars & Curve -->
+    <rect x="280" y="160" width="164" height="114" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12" />
+    <rect x="296" y="176" width="64" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.3" />
+    <rect x="396" y="174" width="32" height="12" rx="6" fill="#34D399" fill-opacity="0.22" />
+
+    <!-- Bars -->
+    <rect x="298" y="226" width="16" height="32" rx="5" fill="#7C3AED" fill-opacity="0.55" />
+    <rect x="322" y="214" width="16" height="44" rx="5" fill="#8B5CF6" fill-opacity="0.7" />
+    <rect x="346" y="220" width="16" height="38" rx="5" fill="#6366F1" fill-opacity="0.8" />
+    <rect x="370" y="200" width="16" height="58" rx="5" fill="url(#cyanGrad)" />
+    <rect x="394" y="192" width="16" height="66" rx="5" fill="url(#violetGrad)" />
+
+    <!-- Curve overlay -->
+    <path d="M306 220 C 325 208, 345 212, 362 198 C 380 185, 396 184, 416 178" stroke="#F0ABFC" stroke-width="2.5" stroke-linecap="round" />
+    <circle cx="416" cy="178" r="4.5" fill="#FFFFFF" stroke="#E879F9" stroke-width="2.5" />
+
+    <!-- Right Lower Card inside Dashboard: Sprint Team Row -->
+    <rect x="280" y="288" width="164" height="68" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12" />
+    <rect x="296" y="302" width="76" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.28" />
+    <circle cx="308" cy="330" r="12" fill="url(#violetGrad)" stroke="#1A1142" stroke-width="2" />
+    <circle cx="326" cy="330" r="12" fill="url(#cyanGrad)" stroke="#1A1142" stroke-width="2" />
+    <circle cx="344" cy="330" r="12" fill="url(#pinkGrad)" stroke="#1A1142" stroke-width="2" />
+    <circle cx="362" cy="330" r="12" fill="#31226E" stroke="#A78BFA" stroke-width="1.5" />
+    <rect x="386" y="324" width="44" height="12" rx="6" fill="url(#emeraldGrad)" fill-opacity="0.85" />
+  </g>
+
+  <!-- Floating Top-Left Badge Card -->
+  <g filter="url(#softShadow)">
+    <rect x="52" y="148" width="128" height="66" rx="16" fill="#231757" stroke="#A78BFA" stroke-opacity="0.4" stroke-width="1.5" />
+    <rect x="66" y="164" width="32" height="32" rx="10" fill="url(#violetGrad)" />
+    <path d="M76 180.5L80.5 185L89 175.5" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="108" y="168" width="56" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.85" />
+    <rect x="108" y="182" width="40" height="7" rx="3.5" fill="#A78BFA" fill-opacity="0.65" />
+  </g>
+
+  <!-- Floating Bottom-Right Velocity Card -->
+  <g filter="url(#softShadow)">
+    <rect x="386" y="318" width="132" height="72" rx="16" fill="#231757" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.5" />
+    <rect x="402" y="334" width="34" height="34" rx="10" fill="url(#cyanGrad)" />
+    <path d="M412 356L419 349L423 353L429 345" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M424 345H429V350" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="446" y="339" width="54" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.85" />
+    <rect x="446" y="353" width="38" height="7" rx="3.5" fill="#34D399" fill-opacity="0.85" />
+  </g>
+</svg>
